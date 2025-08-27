@@ -1,0 +1,6 @@
+{
+  "files.autoSave": "off",
+  "editor.formatOnSave": false,
+  "editor.codeActionsOnSave": {},
+  "eslint.format.enable": false
+}
